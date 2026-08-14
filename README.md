@@ -65,8 +65,7 @@ Presented the methodology and results to the cohort.
 
 ## Other work
 
-Leading a small game development team building published maps for a major game
-platform. Most of this work is private — commercial or confidential.
+Founded and lead a four-person game development team building published maps for a major game platform. The work is commercial and therefore confidential.
 
 ---
 
