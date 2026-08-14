@@ -19,15 +19,42 @@ parsed back into Conjure Oxide's internal format.
 
 I also built a 27-model integration test suite validated against Minion, and
 traced the remaining failures to Minion-specific rewrites in the shared rule
-set — upstream of the adaptor itself. The project was pair-programmed throughout.
+set — upstream of the adaptor itself. 
+
+The project was pair-programmed throughout.
 
 `Rust` · constraint programming · external process invocation
 
 ---
 
+## Nature-inspired reasoning in LLMs
+
+Ongoing research with Prof. Ljubiša Bojić, investigating how nature-inspired
+reasoning strategies affect LLM performance across diverse tasks and models.
+Currently working on experimental design — identifying confounds and refining
+controls for evaluation.
+
+No public output yet.
+
+---
+
+## Data science — Southampton FC
+
+Internship with Southampton FC's Analysis Unit, applying machine learning to league
+and player-tracking data to identify team strengths and weaknesses and the factors
+influencing match outcomes. Processed tracking data into match representations
+supporting recruitment, injury-risk analysis and tactical pattern detection.
+Delivered analytical reports adopted internally, and was invited to return.
+
+The work is confidential, so nothing here is public.
+
+`Python` · machine learning · data analysis
+
+---
+
 ## Emotion recognition — Inspirit AI
 
-Compared four approaches to five-class facial emotion recognition across two feature
+I compared four approaches to five-class facial emotion recognition across two feature
 representations: KNN and logistic regression on facial-landmark distances, MLP and CNN on
 raw pixels. The CNN reached 66% accuracy, 18 points above the MLP on identical input.
 Presented the methodology and results to the cohort.
@@ -38,12 +65,9 @@ Presented the methodology and results to the cohort.
 
 ## Other work
 
-Data science at Southampton FC's Analysis Unit, applying machine learning to league and
-player-tracking data. Leading a small game development team building published maps for various major game platforms. 
-Most of this work is private — commercial or confidential.
-
-Contact for more information: liza.vasiljevic@gmail.com
+Leading a small game development team building published maps for a major game
+platform. Most of this work is private — commercial or confidential.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/jelisavetavasiljevic)
+[LinkedIn](https://www.linkedin.com/in/jelisavetavasiljevic) · liza.vasiljevic@gmail.com
