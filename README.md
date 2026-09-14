@@ -63,9 +63,18 @@ Presented the methodology and results to the cohort.
 
 ---
 
-## Other work
+## AI-driven game studio
 
-Founded and lead a four-person game development team building published maps for a major game platform. The work is commercial and therefore confidential.
+Founded and lead an AI-driven game development studio, built on in-house AI
+systems covering Research, Development, Marketing and Community. The systems are
+platform-agnostic and designed to compound — outcomes feed back into future
+decisions rather than resetting with each project. They share a set of invariants
+covering ownership of state, provider independence, reproducibility and
+verification, enforced in the schema where they can be.
+
+The work is commercial and therefore confidential, so none of it is public.
+
+`TypeScript` · `PostgreSQL` · system architecture · LLM pipelines
 
 ---
 
